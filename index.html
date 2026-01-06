@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>משחק הקפיצות - כיתה ד' 1 המלכים</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="ui">
+            <div id="score">ניקוד: 0</div>
+            <div id="leaderboard">
+                <h3>לוח תוצאות - כיתה ד' 1 המלכים</h3>
+                <div id="leaderboardList"></div>
+            </div>
+        </div>
+        <div id="gameOverScreen" class="hidden">
+            <h2>המשחק נגמר!</h2>
+            <p>הניקוד שלך: <span id="finalScore">0</span></p>
+            <input type="text" id="playerName" placeholder="הכנס את שמך" maxlength="20">
+            <button id="saveScore">שמור תוצאה</button>
+            <button id="restartBtn">שחק שוב</button>
+        </div>
+        <div id="startScreen">
+            <h1>משחק הקפיצות</h1>
+            <p>לחץ על רווח או כפתור הקפיצה כדי לקפוץ</p>
+            <p>חצים שמאלה/ימינה או כפתורי התזוזה כדי לזוז בין המסלולים</p>
+            <p>קפוץ מעל המכשולים כדי לצבור נקודות!</p>
+            <button id="startBtn">התחל משחק</button>
+        </div>
+        <div id="mobileControls" class="hidden">
+            <div id="leftRightButtons">
+                <button id="leftBtn" class="controlBtn">←</button>
+                <button id="rightBtn" class="controlBtn">→</button>
+            </div>
+            <button id="jumpBtn" class="controlBtn jumpBtn">קפוץ</button>
+        </div>
+        <div id="orientationWarning" class="hidden">
+            <p>אנא סובב את הטלפון למצב אופקי</p>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
+
